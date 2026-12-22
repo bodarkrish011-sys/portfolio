@@ -6,7 +6,7 @@ const projectsData = [
       "A full-stack notes application with JWT authentication, allowing users to create, edit, and delete personal notes securely.",
     techStack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
     image:
-      "https://res.cloudinary.com/b57fa0cj/image/upload/v1797943491/KEEPS.png",
+      "https://res.cloudinary.com/b57fa0cj/image/upload/v1797954715/a-phone-above-a-notebook-with-the-google-keep-logo-and-some-sticky-notes-beside-it.avif",
     githubLink: "https://github.com/bodarkrish011-sys/CLONE_GOOGLE_KEEP.git",
   },
   {
@@ -16,7 +16,7 @@ const projectsData = [
       "mini project that simplifies managing paying-guest accommodations. It lets owners add PG listings and rooms, book rooms",
     techStack: ["React", "Express", "MongoDB", "Mongoose", "Tailwind CSS"],
     image:
-      "https://res.cloudinary.com/b57fa0cj/image/upload/v1797943494/MINPG.png",
+      "https://res.cloudinary.com/b57fa0cj/image/upload/v1797954714/OIP_1.webp",
     githubLink:
       "https://github.com/bodarkrish011-sys/MINI_PG_MANAGMENT_SYSTEM.git",
   },
