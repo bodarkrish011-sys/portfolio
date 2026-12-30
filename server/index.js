@@ -22,7 +22,10 @@ app.use(helmet());
 // CORS - restrict to your frontend origin only
 app.use(
   cors({
-    origin: process.env.CLIENT_URI || "http://localhost:5173",
+    origin:
+      process.env.CLIENT_URI ||
+      process.env.RENDER_URI ||
+      "http://localhost:4173",
     credentials: true,
   }),
 );
@@ -49,12 +52,6 @@ const contactLimiter = rateLimit({
   message: "Too many messages sent. Please try again later.",
 });
 
-const PORT = process.env.PORT || 5000;
-
 app.use("/api", dataRouter);
-
-app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`);
-});
 
 export default app;
