@@ -23,8 +23,8 @@ app.use(helmet());
 app.use(
   cors({
     origin:
-      process.env.CLIENT_URI ||
-      process.env.RENDER_URI ||
+      process.env.CLIENT_URI &&
+      process.env.RENDER_URI &&
       "http://localhost:4173",
     credentials: true,
   }),
